@@ -1,0 +1,16 @@
+絵文字画像
+Twemoji 17.0.3 — Twitter, Inc. and other contributors, including the Twemoji community.
+https://github.com/jdecked/twemoji/tree/v17.0.3
+クリエイティブ・コモンズ 表示 4.0 国際（CC BY 4.0）
+https://creativecommons.org/licenses/by/4.0/
+許諾全文は同じフォルダーの Twemoji-LICENSE.txt に収録。SVGは元の絵柄を使用し、PNG形式ではアドイン内でラスタライズします。
+
+資料を配布する際のクレジット例
+Emoji graphics: Twemoji by Twitter, Inc. and other contributors (https://github.com/jdecked/twemoji), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+絵柄を加工した場合は、変更内容を追記してください。
+
+データ
+Unicode Emoji 18.0 — https://www.unicode.org/Public/18.0.0/emoji/emoji-test.txt
+CLDR JSON 49.0.0 — https://github.com/unicode-org/cldr-json/tree/49.0.0
+日本語・英語の名称とキーワードにはUnicode CLDRのデータを使用しています。
+許諾表示は同じフォルダーの Unicode-LICENSE.txt と CLDR-LICENSE.txt に収録。

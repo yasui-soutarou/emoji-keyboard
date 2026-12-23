@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="referrer" content="no-referrer" />
+    <link rel="icon" href="./icons/icon-32.png" />
+    <title>Emoji Palette</title>
+    <script src="https://officeapis.public.onecdn.static.microsoft/1/office.js"></script>
+    <script type="module" crossorigin src="./assets/index-PPe3y--d.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-SrspKH0E.css">
+  </head>
+  <body>
+    <main class="palette">
+      <header>
+        <div class="bar">
+          <h1><img src="./icons/emoji-palette.svg" width="34" height="34" alt="" />Emoji Palette</h1>
+          <button id="tone" class="icon-button" aria-label="肌の色" title="肌の色" aria-expanded="false" aria-controls="tones">
+            <span id="swatch"></span>
+          </button>
+          <button id="settings" class="icon-button" title="設定と出典" aria-label="設定と出典" aria-haspopup="dialog"></button>
+          <div id="tones" class="popup" hidden>
+            <strong>肌の色</strong>
+            <div id="tone-options" class="choices" role="group" aria-label="肌の色"></div>
+            <label id="second-tone-label" hidden>2人目<select id="second-tone"></select></label>
+          </div>
+        </div>
+        <div class="search-box">
+          <span id="search-icon"></span>
+          <input type="search" id="search" placeholder="絵文字を検索（日・英）" aria-label="日本語・英語で絵文字を検索" autocomplete="off" spellcheck="false" />
+          <kbd id="shortcut">/</kbd>
+          <button id="clear" class="icon-button" aria-label="検索をクリア" hidden></button>
+        </div>
+        <nav id="views" aria-label="表示する絵文字">
+          <button data-view="all" aria-pressed="true">すべて</button>
+          <button data-view="history" aria-pressed="false">履歴</button>
+          <button data-view="favorites" aria-pressed="false">お気に入り</button>
+        </nav>
+        <nav id="groups" aria-label="カテゴリ"></nav>
+      </header>
+      <div id="content">
+        <div id="results" aria-label="絵文字の一覧">
+          <div class="empty" role="status">絵文字を読み込んでいます…</div>
+        </div>
+        <div id="notice" role="status" hidden></div>
+      </div>
+      <footer>
+        <div class="preview" hidden>
+          <img id="sample" alt="" width="39" height="39" />
+          <div><strong id="name"></strong><span id="english" lang="en"></span></div>
+          <button id="save" class="icon-button" aria-label="お気に入りに追加"></button>
+        </div>
+        <div id="formats" role="group" aria-label="挿入形式">
+          <button data-format="svg" title="拡大しても鮮明なベクター画像" aria-pressed="true">SVG</button>
+          <button data-format="png" title="背景が透明なPNG画像" aria-pressed="false">PNG</button>
+          <button data-format="text" title="入力位置に文字として挿入" aria-pressed="false">テキスト</button>
+        </div>
+        <div id="web-help" hidden>
+          <span>PowerPointで使うには</span><a href="./manifest.xml" download="EmojiPalette.xml">登録用XMLを保存</a>
+        </div>
+      </footer>
+    </main>
+    <dialog id="preferences" aria-labelledby="dialog-title">
+      <div class="bar">
+        <h2 id="dialog-title">設定と出典</h2>
+        <button id="close" class="icon-button" aria-label="閉じる" autofocus></button>
+      </div>
+      <label class="row">配色
+        <select id="theme">
+          <option value="auto">自動</option>
+          <option value="light">ライト</option>
+          <option value="dark">ダーク</option>
+        </select>
+      </label>
+      <section>
+        <h3>使い方</h3>
+        <p>形式を選び、絵文字をクリックすると挿入できます。テキストの場合は、先にスライド上の入力位置にカーソルを置きます。</p>
+        <p>絵文字の星を押すと、お気に入りに追加できます。履歴とお気に入りはこの端末に保存されます。</p>
+      </section>
+      <section>
+        <h3>画像のクレジット</h3>
+        <p>画像を含む資料を配布する際は、出典欄などに以下を記載してください。</p>
+        <textarea id="credit" readonly rows="4" aria-label="クレジット文">Twemoji graphics © Twitter, Inc. and other contributors (https://github.com/jdecked/twemoji), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).</textarea>
+        <button id="copy" class="action">出典をコピー</button>
+        <p id="versions"></p>
+        <p class="links"><a href="./data/NOTICE.txt" target="_blank" rel="noopener">絵文字・辞書のライセンス</a> · <a href="./lucide-license.txt" target="_blank" rel="noopener">アイコン</a></p>
+      </section>
+    </dialog>
+  </body>
+</html>
