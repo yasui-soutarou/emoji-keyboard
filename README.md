@@ -20,7 +20,9 @@
 
 1. PowerPointを終了します（⌘Q）。Finderで⇧⌘Gを押し、`~/Library/Containers/com.microsoft.Powerpoint/Data/Documents` を開きます。
 2. 中の `wef` フォルダーに `EmojiPalette.xml` をコピーします。`wef` がない場合は作成し、再登録する場合は前回の同名ファイルを置き換えます。
-3. PowerPointを起動し、プレゼンテーションを開きます。［ホーム］→［アドイン］で **Emoji Palette** を選択すると、［ホーム］の［絵文字を挿入］からパネルを開けます。[Macの公式手順](https://learn.microsoft.com/ja-jp/office/dev/add-ins/testing/sideload-an-office-add-in-on-mac)
+3. PowerPointを起動し、プレゼンテーションを開きます。［ホーム］→［アドイン］→［開発者向けアドイン］の **Emoji Palette** を選択します。クリックで開かないときは、アドインの検索欄から Tab キーで Emoji Palette に移動し、Return キーを押します。[Macの公式手順](https://learn.microsoft.com/ja-jp/office/dev/add-ins/testing/sideload-an-office-add-in-on-mac)
+
+PowerPointの再起動後に［絵文字を挿入］ボタンが見当たらないときは、手順3だけを繰り返します。XMLは登録済みのままです。画像を挿入した直後に［Designer］が開いたら、右側の［Emoji Palette］タブを選ぶと絵文字の一覧に戻れます。
 
 ## 絵文字を使う
 
